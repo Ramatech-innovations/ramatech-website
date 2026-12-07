@@ -44,7 +44,7 @@ export const pageMeta = {
   bookConsultation: {
     title: "Book Consultation",
     description:
-      "Book a free 30-minute consultation with a Ramatech engineer to discuss OpenShift, AI, cloud, DevOps, or automation work. No obligation.",
+      "Book a free 30-minute consultation with a Ramatech engineer—OpenShift install, rebuild, upgrade, day-two support, AI, cloud, or DevOps. No obligation.",
   },
   privacy: {
     title: "Privacy Policy",

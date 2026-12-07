@@ -6,15 +6,15 @@ export const openshiftArticlesBatch3: InsightArticle[] = [
   {
     slug: "multi-cluster-management",
     title: "OpenShift Multi-Cluster Management",
-    h1: "OpenShift Multi-Cluster Management for Distributed Fleets",
+    h1: "OpenShift Multi-Cluster Management with ACM and GitOps",
     primaryKeyword: "openshift multi cluster management",
-    metaTitle: "OpenShift Multi-Cluster Management with ACM | Ramatech",
+    metaTitle: "OpenShift Multi-Cluster Management: ACM Hub-Spoke Guide | Ramatech",
     metaDescription:
-      "Manage many OpenShift clusters with Red Hat ACM and GitOps: hub-and-spoke topology, policy propagation, fleet upgrades and governance at scale.",
+      "How to run OpenShift multi-cluster management with ACM: hub-and-spoke layout, policy as code, fleet upgrades, and GitOps so clusters stay consistent.",
     summary:
       "How to approach OpenShift multi-cluster management — ACM hub-spoke, GitOps fleet repos, policy-as-code, and governance patterns for distributed OCP estates.",
     intro: [
-      "OpenShift multi cluster management becomes unavoidable when a single kube-apiserver is no longer a viable blast-radius boundary — geographic distribution, regulatory data residency, team autonomy, or DR requirements push platform leaders toward fleets of clusters unified by policy, Git, and observability rather than one giant control plane.",
+      "OpenShift multi-cluster management is how platform teams keep many clusters under one policy model—ACM hub-and-spoke, GitOps promotion, and upgrade waves—when a single control plane is no longer a safe blast-radius boundary.",
       "Red Hat Advanced Cluster Management (ACM) provides a hub cluster that registers spoke OCP and Kubernetes clusters, enforces policies, and visualizes health. Alternatively, GitOps-centric organizations manage spokes purely through Argo CD ApplicationSets without ACM — each model has trade-offs in compliance enforcement, UI visibility, and operational headcount.",
       "This article maps hub-spoke architecture, cluster lifecycle (create, upgrade, retire), policy propagation with Kyverno or ACM ConfigurationPolicy, and the GitOps patterns that keep fifty clusters from drifting into fifty snowflakes.",
     ],
@@ -106,13 +106,13 @@ export const openshiftArticlesBatch3: InsightArticle[] = [
     title: "OpenShift Disaster Recovery",
     h1: "Business Continuity for OpenShift: Disaster Recovery, RPO, and RTO",
     primaryKeyword: "business continuity for openshift",
-    metaTitle: "Business Continuity for OpenShift: Disaster Recovery, RPO and RTO | Ramatech",
+    metaTitle: "OpenShift Disaster Recovery & Business Continuity Guide | Ramatech",
     metaDescription:
-      "Business continuity for OpenShift: etcd backups, OADP, regional failover, restore testing and RPO/RTO planning for production clusters.",
+      "Plan OpenShift disaster recovery and business continuity: etcd backups, OADP, regional failover, restore drills, and realistic RPO/RTO for production.",
     summary:
       "OpenShift disaster recovery planning with etcd backups, OADP application protection, regional failover patterns, and the restore drills that prove RPO and RTO claims.",
     intro: [
-      "OpenShift disaster recovery is the set of practices that answer two questions under stress: how much data can we afford to lose (RPO), and how fast must services return (RTO). Kubernetes abstractions do not eliminate the need for etcd backups, persistent volume replication, and rehearsed failover — they relocate those concerns from VMs to operators, snapshots, and Git-declared state.",
+      "Business continuity for OpenShift means answering RPO and RTO under stress—how much data you can lose and how fast services must return—with etcd backups, OADP protection, and failover you have actually rehearsed.",
       "A DR plan that lives only in Confluence and never ran in a lab is fiction. Production clusters fail from etcd corruption, regional cloud outages, ransomware on backup targets, and human error during upgrades. Each scenario needs a runbook, owner, and last-tested date visible to leadership — not buried in a ticket closed three years ago.",
       "This article covers etcd backup and restore, OpenShift API for Data Protection (OADP) for application namespaces, multi-cluster active-passive patterns, and how monitoring validates recovery before you declare incident resolved.",
     ],
@@ -210,15 +210,15 @@ export const openshiftArticlesBatch3: InsightArticle[] = [
   {
     slug: "cost-optimization",
     title: "OpenShift Cost Optimization",
-    h1: "OpenShift Cost Optimization Without Sacrificing Reliability",
+    h1: "OpenShift Cost Optimization: Right-Size Nodes, Quotas, and Waste",
     primaryKeyword: "openshift cost optimization",
-    metaTitle: "OpenShift Cost Optimization: Right-Sizing and Quotas | Ramatech",
+    metaTitle: "OpenShift Cost Optimization: Right-Sizing, Quotas, Waste | Ramatech",
     metaDescription:
-      "Cut OpenShift costs without risking availability: right-size nodes, set quotas and limits, tune autoscaling, reclaim storage and use subscriptions well.",
+      "OpenShift cost optimization that keeps SLOs: right-size nodes and pods, namespace quotas, autoscaling bounds, storage cleanup, and clearer subscription core counts.",
     summary:
       "Practical OpenShift cost optimization — resource right-sizing, namespace quotas, autoscaling guardrails, storage cleanup, and Red Hat subscription alignment.",
     intro: [
-      "OpenShift cost optimization is not about starving workloads until they OOMKill — it is about making capacity visible, accountable, and aligned with actual utilization. Platform teams that skip chargeback and quota governance discover cloud invoices or hardware refresh requests that executives reject because nobody can explain who consumed what.",
+      "OpenShift cost optimization is how platform teams cut waste without starving workloads—right-sizing nodes and pods, enforcing quotas, and making utilization visible before the next cloud bill or hardware refresh.",
       "OCP costs aggregate compute (nodes), storage (PVCs and snapshots), network egress, observability retention, and Red Hat subscription cores. Managed offerings like ROSA add control-plane fees. Optimization touches all layers: bin-packing efficiency, eliminating zombie namespaces, tuning over-provisioned Java heaps, and matching subscription SKUs to deployed cores without audit exposure.",
       "This article provides operator-level tactics — Vertical Pod Autoscaler recommendations, LimitRanges, cluster autoscaling bounds, image pruning, and storage class tiering — that preserve SLOs while shrinking waste. Security hardening overlaps here: orphaned resources and over-broad permissions both cost money and increase risk.",
     ],

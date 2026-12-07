@@ -36,7 +36,7 @@ export default function BookConsultationPage() {
       <PageHero
         eyebrow="Consultation"
         title="Free 30-minute consultation"
-        description={`Tell us about your OpenShift, AI, cloud, DevOps, or automation work. ${REPLY_PROMISE}`}
+        description={`Tell us about OpenShift install, rebuild, upgrade, or day-two support—or AI, cloud, and DevOps work. ${REPLY_PROMISE}`}
         breadcrumbs={<Breadcrumbs items={[{ name: "Book Consultation" }]} />}
       />
       <section className="section-light on-light py-14 md:py-16">

@@ -293,15 +293,15 @@ export const openshiftArticlesBatch1: InsightArticle[] = [
   {
     slug: "virtualization",
     title: "OpenShift Virtualization",
-    h1: "VMware to OpenShift Virtualization: Plan Storage, Networking, and MTV Waves",
+    h1: "OpenShift Virtualization: VMware to CNV with Storage, Network, MTV",
     primaryKeyword: "vmware to openshift virtualization",
-    metaTitle: "VMware to OpenShift Virtualization: Migration Checklist | Ramatech",
+    metaTitle: "OpenShift Virtualization: VMware to CNV Migration Guide | Ramatech",
     metaDescription:
-      "Checklist for moving VMs to OpenShift Virtualization: storage for live migration, networking, MTV warm/cold waves, Day-2 ops, and GitOps for VMs. Engineering services — we do not sell Red Hat licenses.",
+      "Plan OpenShift Virtualization (CNV): storage for live migration, Multus networking, MTV warm/cold waves, and Day-2 ops. We install and operate—we do not sell Red Hat licenses.",
     summary:
       "How OpenShift Virtualization (CNV) runs KubeVirt VMs on OCP — storage classes, live migration, multus networking, and pragmatic paths from legacy VMware estates.",
     intro: [
-      "OpenShift virtualization — delivered by the Container-native Virtualization (CNV) operator built on KubeVirt — lets platform teams run full virtual machines on the same nodes, storage, and networking fabric as container workloads. For enterprises with VMware estates, Windows servers, or appliances that cannot containerize overnight, CNV is a consolidation play: one control plane, one RBAC model, one observability stack.",
+      "OpenShift Virtualization (CNV on KubeVirt) lets platform teams run VMs beside containers on one OpenShift control plane—the practical path from VMware estates when Windows servers or appliances cannot containerize overnight.",
       "CNV is not a free vSphere replacement on day one. You need adequate compute headroom for virt-launcher pods, storage classes that support ReadWriteMany or block modes for VM disks, and network attachments via Multus when VMs require VLANs isolated from pod overlay networks. Planning OpenShift virtualization means mapping VM classes, migration windows, and operational runbooks before flipping the first import.",
       "This article covers CNV architecture, storage and networking decisions, migration tooling from VMware (Migration Toolkit for Virtualization, MTV), and how platform engineering teams govern VMs with the same quota, backup, and disaster-recovery expectations as stateful pods.",
     ],
