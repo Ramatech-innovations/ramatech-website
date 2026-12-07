@@ -17,15 +17,15 @@ export const openshiftServices: OpenShiftService[] = [
     pageName: "Installation Services",
     schemaName: "Red Hat OpenShift Installation Services",
     serviceType: "OpenShift Installation Services",
-    metaTitle: "OpenShift Installation Services | Red Hat OCP Deployment | Ramatech India",
+    metaTitle: "OpenShift Installation & Rebuild Services | IPI UPI | Ramatech",
     metaDescription:
-      "Expert Red Hat OpenShift installation services - on-prem bare metal, VMware vSphere, KVM, AWS and air-gapped. IPI and UPI deployment. Serving India and MENA enterprises.",
-    h1: "Red Hat OpenShift Installation Services",
+      "OpenShift installation and fresh rebuild: IPI and UPI on bare metal, VMware, KVM, AWS, and air-gapped. We install and operate—you bring Red Hat entitlements. Book a free consultation.",
+    h1: "OpenShift installation and rebuild services",
     heroSubtext:
-      "Production-grade OpenShift installation for enterprise teams that need predictable architecture, secure defaults, and clean handover from day one.",
+      "New clusters and clean rebuilds on existing hardware when that path fits—predictable architecture, secure defaults, and handover your team can run. Free consultation to scope install vs upgrade.",
     analyticsLabel: "openshift_installation_services",
     whatsappMessage:
-      "Hi Ramatech, I want to discuss OpenShift installation services for our environment.",
+      "Hi Ramatech, I want to discuss OpenShift installation or rebuild for our environment.",
     areaServed,
     sections: [
       {
@@ -243,8 +243,8 @@ export const openshiftServices: OpenShiftService[] = [
       },
     ],
     finalCta: {
-      headline: "Plan Your OpenShift Installation",
-      bookLabel: "Request Installation Quote",
+      headline: "Plan your OpenShift installation or rebuild",
+      bookLabel: "Book Consultation",
       whatsappLabel: "WhatsApp an Engineer",
     },
   },

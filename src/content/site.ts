@@ -23,7 +23,7 @@ export const serviceLinks: NavChild[] = [
   {
     label: "DevOps & Platform Engineering",
     href: "/solutions/devops-platform-engineering",
-    description: "CI/CD, GitOps, and platform automation",
+    description: "CI/CD and GitOps hand-in-hand with OpenShift",
   },
   {
     label: "Business Automation",

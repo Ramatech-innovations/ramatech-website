@@ -9,15 +9,15 @@ export const openshiftServicesPhase4B: OpenShiftService[] = [
     pageName: "Deployment Services",
     schemaName: "OpenShift Deployment Services",
     serviceType: "OpenShift Deployment Services",
-    metaTitle: "OpenShift Deployment Services: Ship Workloads to OCP | Ramatech",
+    metaTitle: "OpenShift Deployment Services: GitOps, Helm, Production Path | Ramatech",
     metaDescription:
-      "Deploy containerised apps and AI workloads on Red Hat OpenShift: Helm charts, Operators, GitOps pipelines and production-ready defaults.",
-    h1: "OpenShift Deployment Services — Ship Workloads Confidently on OCP",
+      "After OpenShift install or rebuild: deploy workloads with Helm, Argo CD GitOps, and production-safe defaults. Free consultation—we install and operate, not sell licenses.",
+    h1: "OpenShift deployment after install: GitOps and production-safe releases",
     heroSubtext:
-      "Production deployment services for teams that need repeatable releases, platform-safe defaults, and faster delivery on Red Hat OpenShift.",
+      "When the cluster is up—new install, rebuild, or upgraded—ship workloads with Helm, Argo CD GitOps, and platform-safe defaults. Book a free consultation to scope the path.",
     analyticsLabel: "deployment-services",
     whatsappMessage:
-      "Hi Ramatech, we need help deploying workloads safely on OpenShift.",
+      "Hi Ramatech, we need help deploying workloads safely on OpenShift after install or upgrade.",
     areaServed,
     midCta: {},
     sections: [
@@ -266,8 +266,8 @@ export const openshiftServicesPhase4B: OpenShiftService[] = [
       },
     ],
     finalCta: {
-      headline: "Plan Your OpenShift Deployments",
-      bookLabel: "Request Deployment Quote",
+      headline: "Plan your OpenShift deployments",
+      bookLabel: "Book Consultation",
       whatsappLabel: "WhatsApp an Engineer",
     },
   },
@@ -276,15 +276,15 @@ export const openshiftServicesPhase4B: OpenShiftService[] = [
     pageName: "Upgrade Services",
     schemaName: "OpenShift Upgrade Services",
     serviceType: "OpenShift Upgrade Services",
-    metaTitle: "OpenShift Upgrade Services | OCP Version Upgrade Experts | Ramatech India",
+    metaTitle: "OpenShift Upgrade Services | Entitled Path & Health Checks | Ramatech",
     metaDescription:
-      "Safe, zero-disruption OpenShift version upgrades - from 4.x to latest. Upgrade path planning, pre-upgrade checks, and rollback procedures.",
-    h1: "OpenShift Upgrade Services — Planned, Low-Risk Version Upgrades",
+      "Supported OpenShift upgrades with your entitlements: health checks, upgrade path planning, compatibility validation, and rollback readiness. Book a free consultation.",
+    h1: "OpenShift upgrade services — planned path with your entitlements",
     heroSubtext:
-      "Structured OpenShift upgrade delivery that reduces outage risk, validates compatibility, and keeps production services stable through version changes.",
+      "Move OpenShift toward a recommended stable release with cluster health checks, compatibility validation, and rollback readiness. We install and operate; we do not sell Red Hat licenses.",
     analyticsLabel: "upgrade-services",
     whatsappMessage:
-      "Hi Ramatech, we need expert help with a safe OpenShift upgrade.",
+      "Hi Ramatech, we need help planning a supported OpenShift upgrade with our entitlements.",
     areaServed,
     midCta: {},
     sections: [
@@ -512,8 +512,8 @@ export const openshiftServicesPhase4B: OpenShiftService[] = [
       },
     ],
     finalCta: {
-      headline: "Plan Your OpenShift Upgrade",
-      bookLabel: "Get Upgrade Assessment",
+      headline: "Plan your OpenShift upgrade",
+      bookLabel: "Book Consultation",
       whatsappLabel: "WhatsApp an SRE",
     },
   },

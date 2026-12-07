@@ -11,14 +11,14 @@ export const openshiftServices: CatalogItem[] = [
     slug: "installation-services",
     title: "OpenShift Installation Services",
     description:
-      "IPI and UPI cluster installation on bare metal, VMware vSphere, KVM, AWS, and air-gapped environments.",
+      "IPI and UPI install or fresh rebuild on bare metal, VMware vSphere, KVM, AWS, and air-gapped environments.",
     href: "/openshift/installation-services",
   },
   {
     slug: "deployment-services",
     title: "OpenShift Deployment Services",
     description:
-      "Production workload deployment, GitOps pipelines, and platform hardening after cluster install.",
+      "After install or rebuild: production workload path with Helm, Argo CD GitOps, and platform hardening.",
     href: "/openshift/deployment-services",
   },
   {
@@ -39,7 +39,7 @@ export const openshiftServices: CatalogItem[] = [
     slug: "upgrade-services",
     title: "OpenShift Upgrade Services",
     description:
-      "Version upgrades, EUS planning, and z-stream patch coordination with rollback readiness.",
+      "Entitled version upgrades, cluster health checks, and rollback readiness—without selling Red Hat licenses.",
     href: "/openshift/upgrade-services",
   },
   {

@@ -30,11 +30,21 @@ export const solutions: Solution[] = [
     slug: "ai-solutions",
     title: "AI Solutions",
     shortTitle: "AI",
-    tagline: "LLM workflows, RAG pipelines, and AI agents built for production.",
+    tagline: "LLM workflows, RAG pipelines, and AI agents—capability engineering for production.",
     description:
-      "We build LLM workflows, RAG pipelines, and AI agents integrated into products and operations, with guardrails, evaluation, observability, and cost control.",
+      "AI capabilities we deliver as engineering services: LLM workflows, RAG pipelines, and AI agents integrated into products and operations, with guardrails, evaluation, observability, and cost control. No AI client stories or metrics until a CLAIMS case study is approved.",
     metaDescription:
-      "AI engineering: LLM workflows, RAG pipelines, and AI agents integrated into products and operations, with guardrails, evaluation, and cost control.",
+      "AI engineering capabilities: LLM workflows, RAG pipelines, and AI agents with guardrails, evaluation, and cost control. Capability wording only—no invented case metrics.",
+    capabilityBlock: {
+      title: "Capability listing (DEC-2026-004)",
+      items: [
+        "LLM workflows with human approval where it matters",
+        "RAG pipelines over your documents with access controls",
+        "AI agents using your tools within defined permissions",
+        "Guardrails, evaluation sets, observability, and cost control",
+      ],
+      note: "These are capabilities, not published AI delivery case studies. Proof stays on CLAIMS until an AI case study is approved.",
+    },
     whatWeDo: [
       {
         title: "LLM workflows",
@@ -212,11 +222,11 @@ export const solutions: Solution[] = [
     slug: "devops-platform-engineering",
     title: "DevOps & Platform Engineering",
     shortTitle: "DevOps & Platform",
-    tagline: "CI/CD, GitOps, and automation for OpenShift and Kubernetes.",
+    tagline: "CI/CD, Helm, and Argo CD GitOps hand-in-hand with OpenShift.",
     description:
-      "We build the path from commit to cluster: CI pipelines, Helm packaging, Argo CD GitOps, and automation of routine platform work, so releases are repeatable and every change is traceable.",
+      "DevOps on the OpenShift platform you run: CI pipelines, Helm packaging, Argo CD GitOps, and automation of routine platform work so releases are repeatable and every change is traceable—alongside install, upgrade, and day-two operations.",
     metaDescription:
-      "DevOps engineering for OpenShift and Kubernetes: Jenkins and GitLab pipelines, Helm, Argo CD GitOps, and Ansible automation, with full handover.",
+      "DevOps with OpenShift: Jenkins and GitLab CI/CD, Helm, Argo CD GitOps, and Ansible automation hand-in-hand with your cluster—not a separate agency pitch.",
     whatWeDo: [
       {
         title: "CI pipelines",
@@ -290,7 +300,7 @@ export const solutions: Solution[] = [
       {
         question: "Do you only work on OpenShift?",
         answer:
-          "Most of our DevOps work runs on OpenShift. The same pipeline and GitOps patterns apply to upstream Kubernetes.",
+          "Most of our DevOps work runs hand-in-hand with OpenShift install, upgrade, and day-two operations. The same pipeline and GitOps patterns can apply to upstream Kubernetes when that is your platform.",
       },
       {
         question: "Can you work with our existing CI tool?",
