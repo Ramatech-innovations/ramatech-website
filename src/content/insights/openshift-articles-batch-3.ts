@@ -319,13 +319,13 @@ export const openshiftArticlesBatch3: InsightArticle[] = [
     title: "OpenShift AI Integration",
     h1: "OpenShift AI Integration: RHOAI, GPUs, and MLOps on OCP",
     primaryKeyword: "openshift ai integration",
-    metaTitle: "OpenShift AI Guide: GPUs, Model Serving and MLOps | Ramatech",
+    metaTitle: "OpenShift AI Capabilities: GPUs, Serving, MLOps on OCP | Ramatech",
     metaDescription:
-      "Run AI on OpenShift with Red Hat OpenShift AI: the GPU operator, model serving, notebooks, pipelines and MLOps patterns for enterprise platforms.",
+      "OpenShift AI capability guide: Red Hat OpenShift AI patterns for GPUs, model serving, notebooks, and MLOps—engineering capability wording, not client case metrics.",
     summary:
       "Enterprise OpenShift AI integration using RHOAI — GPU scheduling, model serving, Kubeflow pipelines, data governance, and platform patterns for ML on OCP.",
     intro: [
-      "OpenShift AI integration brings machine learning workloads onto the same platform that already runs your APIs, batch jobs, and data services — unified RBAC, routes, monitoring, and GitOps instead of a shadow ML cloud with separate identity and no audit trail. Red Hat OpenShift AI (RHOAI) packages Open Data Hub components: notebooks, model serving, pipelines, and operator-managed dependencies certified against OCP.",
+      "OpenShift AI integration is a platform capability path: run ML workloads on the same OpenShift estate as your APIs and data services—unified RBAC, routes, monitoring, and GitOps—rather than a shadow ML cloud. Red Hat OpenShift AI (RHOAI) packages Open Data Hub components: notebooks, model serving, pipelines, and operator-managed dependencies certified against OCP. This guide is capability engineering, not a published AI delivery case study.",
       "GPUs are the scarce resource that shapes architecture. NVIDIA GPU Operator labels nodes, installs drivers and device plugins, and exposes fractional GPUs via MIG or time-slicing where appropriate. Platform teams must coordinate GPU machine sets, driver versions, and CUDA compatibility with data science teams before the first Jupyter notebook lands in production.",
       "This article covers RHOAI installation, workload patterns for training vs inference, model serving with KServe, data connectivity and governance, and how AI platforms relate to the broader OpenShift vs Kubernetes platform decision.",
       "OpenShift AI integration fails when treated as a side cluster for data science — success requires the same change management, monitoring, and security review as customer-facing APIs. GPUs are expensive; governance is how you keep them productive.",

@@ -30,11 +30,21 @@ export const solutions: Solution[] = [
     slug: "ai-solutions",
     title: "AI Solutions",
     shortTitle: "AI",
-    tagline: "LLM workflows, RAG pipelines, and AI agents built for production.",
+    tagline: "LLM workflows, RAG pipelines, and AI agents—capability engineering for production.",
     description:
-      "We build LLM workflows, RAG pipelines, and AI agents integrated into products and operations, with guardrails, evaluation, observability, and cost control.",
+      "AI capabilities we deliver as engineering services: LLM workflows, RAG pipelines, and AI agents integrated into products and operations, with guardrails, evaluation, observability, and cost control. No AI client stories or metrics until a CLAIMS case study is approved.",
     metaDescription:
-      "AI engineering: LLM workflows, RAG pipelines, and AI agents integrated into products and operations, with guardrails, evaluation, and cost control.",
+      "AI engineering capabilities: LLM workflows, RAG pipelines, and AI agents with guardrails, evaluation, and cost control. Capability wording only—no invented case metrics.",
+    capabilityBlock: {
+      title: "Capability listing (DEC-2026-004)",
+      items: [
+        "LLM workflows with human approval where it matters",
+        "RAG pipelines over your documents with access controls",
+        "AI agents using your tools within defined permissions",
+        "Guardrails, evaluation sets, observability, and cost control",
+      ],
+      note: "These are capabilities, not published AI delivery case studies. Proof stays on CLAIMS until an AI case study is approved.",
+    },
     whatWeDo: [
       {
         title: "LLM workflows",
