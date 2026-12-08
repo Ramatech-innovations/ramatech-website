@@ -16,6 +16,12 @@ const nextConfig: NextConfig = {
         destination: "/favicon.ico",
         permanent: true,
       },
+      {
+        // GSC 404 typo (MKT-2026-049 B3 / 2026-12-08 Coverage Drilldown)
+        source: "/insightsInsights",
+        destination: "/insights",
+        permanent: true,
+      },
       ...[
         "observability-platform-scale",
         "ai-automation-operations",
