@@ -321,7 +321,8 @@ export const industryLandings: IndustryLanding[] = [
     faqs: [
       {
         question: "Do you work with businesses outside major cities?",
-        answer: "Yes — we work remotely across India.",
+        answer:
+          "Yes. Across India we deliver on-prem, hybrid, or cloud as scoped for the engagement; remote when that fits.",
       },
       {
         question: "How is a project priced?",

@@ -2,14 +2,14 @@
 
 export const pageMeta = {
   home: {
-    title: "OpenShift & Production AI Engineering Services",
+    title: "Technology Solutions for Cloud, DevOps, Platforms & AI",
     description:
-      "Ramatech is an engineering services firm for Red Hat OpenShift platforms and production AI, plus cloud, DevOps, and automation for platform and product teams.",
+      "Ramatech Innovation is a technology solutions company for cloud, DevOps, platforms including OpenShift, and production AI — plus automation for platform and product teams.",
   },
   about: {
     title: "About",
     description:
-      "Ramatech Innovation is an engineering firm for OpenShift platforms and production AI. We install, build, and hand over systems your team can run.",
+      "Ramatech Innovation is a technology solutions company for cloud, DevOps, platforms, and production AI. We install, build, and hand over systems your team can run.",
   },
   solutions: {
     title: "Services",
