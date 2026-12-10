@@ -1027,7 +1027,7 @@ export const openshiftServices: OpenShiftService[] = [
       {
         question: "Do you offer remote consulting?",
         answer:
-          "Yes. All consulting engagements can be delivered remotely. We work with teams across India and worldwide.",
+          "Yes. Consulting can be delivered remotely. For India engagements we also support on-prem, hybrid, or on-site work when scoped. We work with teams across India and worldwide.",
       },
       {
         question: "How long does a typical architecture review take?",

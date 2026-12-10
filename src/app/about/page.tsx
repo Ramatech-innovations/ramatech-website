@@ -40,7 +40,7 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About"
-        title="An engineering firm for OpenShift platforms and production AI"
+        title="A technology solutions company for cloud, DevOps, platforms, and production AI"
         description="Ramatech Innovation works with teams across India and worldwide. We install, build, and hand over systems your team can run."
         breadcrumbs={<Breadcrumbs items={[{ name: "About" }]} />}
       />
@@ -50,13 +50,14 @@ export default function AboutPage() {
           <div className="max-w-2xl space-y-4 text-body-lg leading-relaxed text-slate-700">
             <h2 className="type-h2-section text-brand-ink">Who we are</h2>
             <p>
-              We are a small engineering team. Most of our work is Red Hat OpenShift: installing
-              clusters on bare metal, VMware vSphere, KVM, AWS, and air-gapped networks, moving
-              workloads onto them, and setting up GitOps so they stay manageable.
+              Ramatech Innovation is a technology solutions company. A major platform focus is Red
+              Hat OpenShift — installing clusters on bare metal, VMware vSphere, KVM, AWS, and
+              air-gapped networks, moving workloads onto them, and setting up GitOps so they stay
+              manageable — alongside cloud, DevOps, and automation.
             </p>
             <p>
-              We also build AI systems for production, and take on cloud, DevOps, automation, and
-              software work where it fits the same engineering approach.
+              We also build AI systems for production, and take on software work where it fits the
+              same solutions approach.
             </p>
             <p>
               From a single task to a full platform build. Scoped per project.

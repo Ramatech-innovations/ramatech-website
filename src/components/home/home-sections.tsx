@@ -91,13 +91,14 @@ function HeroSection() {
     <section className="section-light on-light border-b border-slate-200">
       <div className={`${PAGE_CONTAINER} grid gap-12 py-16 md:py-20 lg:grid-cols-2 lg:items-center lg:py-24`}>
         <div className="max-w-xl">
-          <p className="type-eyebrow">Engineering services · India and worldwide</p>
+          <p className="type-eyebrow">Technology solutions · India and worldwide</p>
           <h1 className="type-display-lg mt-4 text-brand-ink">
-            Engineering OpenShift platforms and production AI
+            Technology solutions for cloud, DevOps, platforms, and production AI
           </h1>
           <p className="mt-5 text-body-lg leading-relaxed text-slate-600">
-            We install, migrate, and operate Red Hat OpenShift, and build AI systems for production,
-            plus cloud, DevOps, and automation. Engineers do the work and hand it over to your team.
+            We deliver cloud, DevOps, and platform solutions — including Red Hat OpenShift as a core
+            platform capability — and build AI systems for production, plus automation and software
+            where it fits. Engineers do the work and hand it over to your team.
           </p>
           <p className="mt-3 text-sm text-slate-500">
             <Link
@@ -106,7 +107,7 @@ function HeroSection() {
             >
               Read a delivery story
             </Link>
-            {" — "}OpenShift on bare metal with OpenShift Virtualization.
+            {" — "}platform delivery on bare metal with OpenShift Virtualization.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Button asChild size="lg">
